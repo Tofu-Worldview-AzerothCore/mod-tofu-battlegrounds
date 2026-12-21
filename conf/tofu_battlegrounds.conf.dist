@@ -1,0 +1,19 @@
+[worldserver]
+
+###################################################################################################
+# wow-tofuworld-battlegrounds
+#
+# All keys are read again on .reload config.
+###################################################################################################
+
+#    TofuBattlegrounds.CallToArms.Enable
+#        Description: Give Call to Arms its own first win of the day, separate from the Random Battleground's. A random game that lands on the Call to Arms battleground then pays both bonuses. The amounts are the core's Battleground.Reward* keys. Needs EnablePlayerSettings = 1.
+#        Default:     0 (stock: one bonus, one shared first win)
+
+TofuBattlegrounds.CallToArms.Enable = 0
+
+#    TofuBattlegrounds.CallToArms.Log
+#        Description: One Server.log line for each player at the end of a Call to Arms game.
+#        Default:     0
+
+TofuBattlegrounds.CallToArms.Log = 0
