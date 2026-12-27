@@ -1,4 +1,4 @@
-// wow-tofuworld-battlegrounds: the Random Battleground and Call to Arms bonuses as two separate daily bonuses.
+// mod-tofu-battlegrounds: the Random Battleground and Call to Arms bonuses as two separate daily bonuses.
 //
 // Stock (Battleground::EndBattleground) pays one bonus when a game is random or its map is this week's Call to Arms, and both share one first-win flag (Player::GetRandomWinner). With TofuBattlegrounds.CallToArms.Enable = 1 the core's flag belongs to the Random Battleground and this file keeps a second one for Call to Arms:
 // - A random game on the Call to Arms map pays both bonuses, each by its own flag.
