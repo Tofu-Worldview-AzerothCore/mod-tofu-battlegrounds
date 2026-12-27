@@ -1,18 +1,16 @@
-# wow-tofuworld-battlegrounds
+# mod-tofu-battlegrounds
 
-AzerothCore module for the Tofu Worldview server (mod-playerbots fork of azerothcore-wotlk, WotLK 3.3.5a). Deployed as `mod-tofu-battlegrounds`.
+Gives the two daily battleground win bonuses separate first wins, so one win no longer uses up both.
 
-## What it does
+<!-- screenshot: The battleground window showing both daily bonuses (docs/mod-tofu-battlegrounds.png) -->
 
-- Random Battleground and Call to Arms each have their own first win of the day. A random game that lands on the Call to Arms battleground pays both bonuses.
-- The client's reward display (`GetHolidayBGHonorCurrencyBonuses`) shows the Call to Arms bonus by its own first win.
-- `src/TofuBattlegrounds.h` tells other modules which first wins a character has taken.
+- Random Battleground and Call to Arms, the featured weekend battleground, each pay their own first-win-of-the-day honor and arena points.
+- A random game that lands on the Call to Arms battleground pays both.
+- The battleground window shows each bonus as taken or open.
+- Off by default. Needs `EnablePlayerSettings = 1` in `worldserver.conf`.
 
 ## Install
 
-1. Put this repo in the deploy set `WoW Projects\modules` under the folder name `mod-tofu-battlegrounds` and rebuild.
-2. Copy `tofu_battlegrounds.conf.dist` to `tofu_battlegrounds.conf` in `configs\modules` and set `TofuBattlegrounds.CallToArms.Enable = 1`.
+Clone into `modules/` of your AzerothCore source, re-run CMake, and rebuild. Copy `conf/tofu_battlegrounds.conf.dist` to `tofu_battlegrounds.conf`.
 
-## Data
-
-Character setting `mod-tofu-battlegrounds` index 0 in `character_settings`. No tables and no SQL.
+MIT License. Part of [Tofu Worldview](https://github.com/Tofu-Worldview-AzerothCore).
